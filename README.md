@@ -16,7 +16,7 @@ Este repositorio contiene:
 
 El directorio /proc no fue comprimido. Se incluye el archivo particion.txt con el contenido de /proc/partitions.
 
-Uso del script de backup
+Uso del script de backup:
 ./backup_full.sh <origen> <destino>
 
 Automatización de backups con cron
