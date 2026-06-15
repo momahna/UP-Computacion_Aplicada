@@ -1,16 +1,14 @@
 # UP-Computacion_Aplicada
 Repositorio grupal para el trabajo práctico de la materia Computación Aplicada de la Universidad de Palermo.
 
-*Docentes*
-Martín Barrios 
-Matias Chiesa
+*Docentes*: Martín Barrios / Matias Chiesa
 
 *Grupo 6* 
-*Integrantes del grupo*
-Natalia Soledad Álvarez
-Micaela Cecilia Omahna
+
+*Integrantes del grupo*: Natalia Soledad Álvarez / Micaela Cecilia Omahna
 
 *Contenido del proyecto*
+
 Este repositorio contiene:
 
 1. Compresiones de directorios requeridos: /root, /etc, /opt, /www_dir, /backup_dir, /proc/particion
